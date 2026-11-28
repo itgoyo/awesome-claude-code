@@ -220,6 +220,7 @@ Large collections of skills, specialized agents, and reusable AI behaviors.
 | [htdt/godogen](https://github.com/htdt/godogen) | 2.8k ⭐ | Claude Code skills that build complete Godot 4 projects from a game description |
 | [vkehfdl1/slides-grab](https://github.com/vkehfdl1/slides-grab) | 468 ⭐ | Best harness + editor + linter for generating slides in Claude Code / Codex |
 | [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | 1.5k ⭐ | World's first open-source agentic video production system — 11 pipelines, 49 tools, 400+ agent skills |
+| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 763 ⭐ | Open source skills for Claude Code, Cursor and Codex that plan the work first, then verify it with tests and formal checks |
 | [sangrokjung/claude-forge](https://github.com/sangrokjung/claude-forge) | 648 ⭐ | Supercharge Claude Code with 11 AI agents, 36 commands & 15 skills |
 | [nagisanzenin/claude-code-production-grade-plugin](https://github.com/nagisanzenin/claude-code-production-grade-plugin) | 136 ⭐ | Fully autonomous production-grade SaaS pipeline — 14 bundled skills, CEO/CTO commands |
 | [Aedelon/claude-code-blueprint](https://github.com/Aedelon/claude-code-blueprint) | 71 ⭐ | Production-grade Claude Code configuration: skills, agents, hooks, rules, and permissions |
