@@ -216,6 +216,7 @@
 | [htdt/godogen](https://github.com/htdt/godogen) | 2.8k ⭐ | 根据游戏描述构建完整 Godot 4 项目的 Claude Code 技能 |
 | [vkehfdl1/slides-grab](https://github.com/vkehfdl1/slides-grab) | 468 ⭐ | Claude Code / Codex 中生成幻灯片的最佳 Harness + 编辑器 + Linter |
 | [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | 1.5k ⭐ | 全球首个开源 Agentic 视频制作系统 —— 11 条流水线、49 个工具、400+ Agent 技能 |
+| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 763 ⭐ | 开源 Skills 合集,适用于 Claude Code、Cursor 和 Codex,先规划再编码,完成前用测试和形式化验证检查结果 |
 | [sangrokjung/claude-forge](https://github.com/sangrokjung/claude-forge) | 648 ⭐ | 为 Claude Code 提速 —— 11 个 AI Agent、36 个命令、15 个技能 |
 | [libukai/awesome-agent-skills](https://github.com/libukai/awesome-agent-skills) | ~5k ⭐ | 精选 Agent 技能集合 |
 
