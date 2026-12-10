@@ -288,6 +288,7 @@ CLAUDE.md 模板、配置指南和 Claude Code 项目最佳实践。
 | [tddworks/ClaudeBar](https://github.com/tddworks/ClaudeBar) | — | 监控 AI 编程助手配额的 macOS 菜单栏应用 |
 | [junhoyeo/tokscale](https://github.com/junhoyeo/tokscale) | 1.8k ⭐ | 追踪 OpenCode、Claude Code、OpenClaw 等工具 Token 用量的 CLI 工具 |
 | [steipete/CodexBar](https://github.com/steipete/CodexBar) | 10.6k ⭐ | 无需登录即可查看 OpenAI Codex 和 Claude Code 用量统计 |
+| [kushal867/aafaiai-coach](https://github.com/kushal867/aafaiai-coach) | 0 ⭐ | 分析会话费用的原因：从本地 Claude Code / Codex 日志找出每次请求的上下文大小、反复失败的命令、循环调用和重复读取的文件，并给出 CLAUDE.md / AGENTS.md 修复建议 |
 
 ---
 
