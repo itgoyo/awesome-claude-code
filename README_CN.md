@@ -138,6 +138,7 @@
 | [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) | 21.6k ⭐ | 免费、本地、开源的 24/7 协作应用，支持 Gemini CLI 的 OpenClaw |
 | [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) | 18.7k ⭐ | Claude Code 插件 —— 实时显示上下文用量、活跃工具、运行中的 Agent |
 | [superset-sh/superset](https://github.com/superset-sh/superset) | 9.5k ⭐ | AI Agent 时代的代码编辑器 —— 在本机运行 Claude Code、Codex 等 Agent 大军 |
+| [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) | 7.7k ⭐ | 本地优先的桌面工作区，可运行本机安装的 Claude Code CLI，与其他项目助手协作 |
 | [LKbaba/Claude-code-ChatInWindows](https://github.com/LKbaba/Claude-code-ChatInWindows) | 210 ⭐ | VS Code 中的 Claude Code 全功能 GUI —— 支持 Windows（无需 WSL）、macOS，第三方 API，MCP 插件 |
 | [opactorai/Claudable](https://github.com/opactorai/Claudable) | 3.9k ⭐ | 利用 Claude Code、Codex 等本地 CLI Agent 的开源 Web 构建器 |
 | [Gitlawb/openclaude](https://github.com/Gitlawb/openclaude) | 21k ⭐ | 开源编程 Agent CLI，支持 OpenAI、Gemini、DeepSeek、Ollama、Codex、GitHub Models |
