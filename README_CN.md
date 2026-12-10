@@ -343,6 +343,7 @@ CLAUDE.md 模板、配置指南和 Claude Code 项目最佳实践。
 |---|---|---|
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 20.6k ⭐ | Claude Code 的营销技能 —— CRO、文案撰写、SEO、分析和增长工程 |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 4.7k ⭐ | Claude Code 通用 SEO 技能 —— 19 个子技能、12 个子 Agent、3 个扩展 |
+| [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | 80 ⭐ | 用于技术 SEO 审计、生成结构化数据、关键词聚类和检查 AI 搜索可见性的 Claude Code 插件。 |
 | [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | 2.3k ⭐ | Claude Code 付费广告审计和优化技能 —— 覆盖 Google、Meta 的 225+ 检查项 |
 | [zubair-trabzada/ai-marketing-claude](https://github.com/zubair-trabzada/ai-marketing-claude) | 1.3k ⭐ | Claude Code 的 AI 营销套件 —— 15 个营销技能，含并行子 Agent |
 | [zubair-trabzada/ai-legal-claude](https://github.com/zubair-trabzada/ai-legal-claude) | 724 ⭐ | Claude Code 的 AI 法律助手技能 —— 合同审查、风险分析、NDA 生成 |
