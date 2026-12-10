@@ -290,6 +290,7 @@ CLAUDE.md 模板、配置指南和 Claude Code 项目最佳实践。
 | [steipete/CodexBar](https://github.com/steipete/CodexBar) | 10.6k ⭐ | 无需登录即可查看 OpenAI Codex 和 Claude Code 用量统计 |
 
 ---
+| [work-address/dashboard](https://github.com/work-address/dashboard/tree/main/packages/agent-tracker) | 0 ⭐ | 收集 Claude Code 会话时长的 Node.js 命令行工具，可在项目报告中单独查看 AI 助手与开发者的工时 |
 
 ## IDE 与编辑器集成
 

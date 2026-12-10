@@ -300,6 +300,7 @@ Tools for monitoring Claude Code token usage, costs, and session analytics.
 | [steipete/CodexBar](https://github.com/steipete/CodexBar) | 10.6k ⭐ | Show usage stats for OpenAI Codex and Claude Code without having to login |
 
 ---
+| [work-address/dashboard](https://github.com/work-address/dashboard/tree/main/packages/agent-tracker) | 0 ⭐ | Node.js CLI that records Claude Code session duration and reports it separately from human project hours |
 
 ## IDE & Editor Integrations
 
