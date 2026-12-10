@@ -139,6 +139,7 @@ Graphical interfaces, web UIs, and desktop applications for Claude Code.
 | [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) | 21.6k ⭐ | Free, local, open-source 24/7 Cowork app with OpenClaw for Gemini CLI |
 | [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) | 18.7k ⭐ | Claude Code plugin showing context usage, active tools, running agents and what's happening in real-time |
 | [superset-sh/superset](https://github.com/superset-sh/superset) | 9.5k ⭐ | Code editor for the AI agents era — run an army of Claude Code, Codex, etc. on your machine |
+| [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) | 7.7k ⭐ | Local-first desktop workspace that runs an installed Claude Code CLI alongside other project agents |
 | [LKbaba/Claude-code-ChatInWindows](https://github.com/LKbaba/Claude-code-ChatInWindows) | 210 ⭐ | Full-featured GUI for Claude Code CLI in VS Code — Windows (no WSL) & macOS, third-party API, MCP plugins |
 | [opactorai/Claudable](https://github.com/opactorai/Claudable) | 3.9k ⭐ | Open-source web builder that leverages local CLI agents like Claude Code, Codex |
 | [Gitlawb/openclaude](https://github.com/Gitlawb/openclaude) | 21k ⭐ | Open-source coding-agent CLI for OpenAI, Gemini, DeepSeek, Ollama, Codex, GitHub Models |
