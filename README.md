@@ -357,6 +357,7 @@ Specialized skills for specific domains like marketing, SEO, legal, research, an
 |---|---|---|
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 20.6k ⭐ | Marketing skills for Claude Code — CRO, copywriting, SEO, analytics, growth engineering |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 4.7k ⭐ | Universal SEO skill for Claude Code — 19 sub-skills, 12 subagents, 3 extensions |
+| [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | 80 ⭐ | Claude Code plugin for technical SEO audits, structured data, keyword clustering, and AI search visibility. |
 | [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | 2.3k ⭐ | Paid advertising audit & optimization skill for Claude Code — 225+ checks across Google, Meta |
 | [zubair-trabzada/ai-marketing-claude](https://github.com/zubair-trabzada/ai-marketing-claude) | 1.3k ⭐ | AI Marketing Suite for Claude Code — 15 marketing skills with parallel subagents |
 | [zubair-trabzada/ai-legal-claude](https://github.com/zubair-trabzada/ai-legal-claude) | 724 ⭐ | AI Legal Assistant skill for Claude Code — contract review, risk analysis, NDA generation |
