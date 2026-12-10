@@ -94,6 +94,7 @@ Tools for running, managing, and coordinating multiple Claude Code agents in par
 | [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) | 18k ⭐ | All-in-one agentic engineering platform — #1 coding agent on OpenRouter, 1.5M+ users |
 | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 17.1k ⭐ | 100+ specialized Claude Code subagents covering a wide range of development use cases |
 | [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad) | 7k ⭐ | Manage multiple AI terminal agents like Claude Code, Codex, OpenCode, and Amp |
+| [integry/propr](https://github.com/integry/propr) | 52 ⭐ | Self-hosted GitHub orchestration that runs Claude Code and other coding agents in isolated containers and worktrees, turning labeled issues into reviewable PRs |
 | [yohey-w/multi-agent-shogun](https://github.com/yohey-w/multi-agent-shogun) | 1.2k ⭐ | Samurai-inspired multi-agent system for Claude Code — orchestrate parallel AI tasks via tmux |
 | [Dicklesworthstone/claude_code_agent_farm](https://github.com/Dicklesworthstone/claude_code_agent_farm) | — | Orchestration framework for running 20+ Claude Code agents in parallel: automated bug fixing |
 | [opslane/opslane](https://github.com/opslane/opslane) | 772 ⭐ | Run multiple Claude Code sessions in parallel |

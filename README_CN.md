@@ -94,6 +94,7 @@
 | [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) | 18k ⭐ | 一体化 AI 工程平台 —— OpenRouter 上最受欢迎的开源编程 Agent，150 万+ 用户 |
 | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 17.1k ⭐ | 100+ 个专用 Claude Code 子智能体，覆盖各类开发场景 |
 | [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad) | 7k ⭐ | 管理多个 AI 终端 Agent（Claude Code、Codex、OpenCode、Amp） |
+| [integry/propr](https://github.com/integry/propr) | 52 ⭐ | 面向 GitHub 的自托管编排工具，让 Claude Code 等编码智能体在独立容器和 Git 工作树中并行执行，并将带标签的议题转成可审查的拉取请求 |
 | [yohey-w/multi-agent-shogun](https://github.com/yohey-w/multi-agent-shogun) | 1.2k ⭐ | 武士主题的 Claude Code 多智能体系统 —— 通过 tmux 编排并行 AI 任务 |
 | [Dicklesworthstone/claude_code_agent_farm](https://github.com/Dicklesworthstone/claude_code_agent_farm) | — | 同时运行 20+ 个 Claude Code Agent 的编排框架，支持自动修复 Bug |
 | [opslane/opslane](https://github.com/opslane/opslane) | 772 ⭐ | 并行运行多个 Claude Code 会话 |
