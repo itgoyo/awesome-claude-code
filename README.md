@@ -298,6 +298,7 @@ Tools for monitoring Claude Code token usage, costs, and session analytics.
 | [tddworks/ClaudeBar](https://github.com/tddworks/ClaudeBar) | — | macOS menu bar app that monitors AI coding assistant usage quotas |
 | [junhoyeo/tokscale](https://github.com/junhoyeo/tokscale) | 1.8k ⭐ | CLI tool for tracking token usage from OpenCode, Claude Code, OpenClaw, and more |
 | [steipete/CodexBar](https://github.com/steipete/CodexBar) | 10.6k ⭐ | Show usage stats for OpenAI Codex and Claude Code without having to login |
+| [kushal867/aafaiai-coach](https://github.com/kushal867/aafaiai-coach) | 0 ⭐ | Explains why sessions cost what they do: context size per request, failing commands, loops, and repeated file reads in local Claude Code/Codex logs, plus suggested CLAUDE.md/AGENTS.md fixes |
 
 ---
 
