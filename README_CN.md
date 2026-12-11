@@ -350,6 +350,7 @@ CLAUDE.md 模板、配置指南和 Claude Code 项目最佳实践。
 | [deusyu/translate-book](https://github.com/deusyu/translate-book) | 617 ⭐ | 使用并行子 Agent 翻译整本书（PDF/DOCX/EPUB）的 Claude Code 技能 |
 | [Affitor/affiliate-skills](https://github.com/Affitor/affiliate-skills) | 309 ⭐ | 50 个联盟营销 AI Agent 技能 —— 研究热门内容、撰写数据支撑的文章 |
 | [CosmoBlk/email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) | 132 ⭐ | Claude Code 邮件营销技能 —— 5.5 万字、908 个来源、19 个行业手册 |
+| [nymphar-ai/lead-scorer-plugin](https://github.com/nymphar-ai/lead-scorer-plugin) | 0 ⭐ | 通过 Lead Scorer MCP 按产品标准评估潜在客户、检查 CRM 数据并起草外联消息的 Claude Code 技能。 |
 
 ---
 
