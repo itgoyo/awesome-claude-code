@@ -187,6 +187,7 @@
 | [Sunwood-ai-labs/draw-io-skill](https://github.com/Sunwood-ai-labs/draw-io-skill) | 31 ⭐ | 原生 draw.io 技能，含导出助手、SVG 检查，适用于 Codex 和 Claude Code |
 | [teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py) | 10.3k ⭐ | Google NotebookLM 的非官方 Python API 和 Agentic 技能 |
 | [mendixlabs/mxcli](https://github.com/mendixlabs/mxcli) | 61 ⭐ | Mendix CLI —— 无头方式操作 Mendix 项目，支持第三方 AI Agent |
+| [AceDataCloud/SeedanceMCP](https://github.com/AceDataCloud/SeedanceMCP) | 24 ⭐ | 在 Claude Code 中用提示词或首尾帧生成视频草稿，再通过 Ace Data Cloud 按量 API 查回原任务。 |
 
 ---
 
