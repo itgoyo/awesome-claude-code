@@ -123,6 +123,7 @@
 | [UfoMiao/zcf](https://github.com/UfoMiao/zcf) | 5.9k ⭐ | Claude Code & Codex 零配置代码流 |
 | [automazeio/vibeproxy](https://github.com/automazeio/vibeproxy) | 2.4k ⭐ | 原生 macOS 菜单栏应用 —— 在 AI 编程工具中使用 Claude Code & ChatGPT 订阅 |
 | [heyhuynhgiabuu/proxypal](https://github.com/heyhuynhgiabuu/proxypal) | 1.1k ⭐ | 桌面应用 —— 将 Claude、ChatGPT、Gemini、GitHub Copilot 订阅用于编程工具 |
+| [ai-dashboad/ai-panel](https://github.com/ai-dashboad/ai-panel) | 59 ⭐ | MIT 协议、可自托管的 AI API 网关 / Token 中转站系统（Go + React），提供兼容 OpenAI 与 Anthropic 的接口，可供 Claude Code 接入，支持多上游密钥池与自动故障转移、RPM/TPM 限流，以及预付余额计费 |
 
 ---
 
