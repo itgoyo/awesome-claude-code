@@ -124,6 +124,7 @@ Tools for routing Claude Code requests through different models or creating comp
 | [UfoMiao/zcf](https://github.com/UfoMiao/zcf) | 5.9k ⭐ | Zero-Config Code Flow for Claude Code & Codex |
 | [automazeio/vibeproxy](https://github.com/automazeio/vibeproxy) | 2.4k ⭐ | Native macOS menu bar app to use Claude Code & ChatGPT subscriptions with AI coding tools |
 | [heyhuynhgiabuu/proxypal](https://github.com/heyhuynhgiabuu/proxypal) | 1.1k ⭐ | Desktop app to use AI subscriptions (Claude, ChatGPT, Gemini, GitHub Copilot) with coding tools |
+| [ai-dashboad/ai-panel](https://github.com/ai-dashboad/ai-panel) | 59 ⭐ | MIT-licensed self-hosted AI API gateway in Go (Kratos) + React, with an OpenAI- and Anthropic-compatible endpoint for Claude Code, key-pool failover, rate limits, and prepaid usage billing |
 
 ---
 
