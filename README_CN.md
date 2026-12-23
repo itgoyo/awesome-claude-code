@@ -146,6 +146,7 @@
 | [steipete/CodexBar](https://github.com/steipete/CodexBar) | 10.6k ⭐ | 无需登录即可查看 OpenAI Codex 和 Claude Code 用量统计 |
 | [nyatinte/ccexp](https://github.com/nyatinte/ccexp) | 264 ⭐ | 交互式终端界面 —— 发现、预览和管理 Claude Code 配置 |
 | [kaida-palooza/ccpoke](https://github.com/kaida-palooza/ccpoke) | 97 ⭐ | AI 编程 Agent 与手机之间的桥梁 —— 通知、双向聊天、权限管理 |
+| [claude-kk](https://claude.kk666.best) | - | CLAUDECLUB 自研桌面客户端，一键配好 Claude Code 环境，装上登上账号打开就能干活 |
 
 ---
 
