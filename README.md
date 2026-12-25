@@ -326,6 +326,7 @@ Tools for managing Claude Code security, permissions, and running in sandboxed e
 | [VishalJ99/claude-docker](https://github.com/VishalJ99/claude-docker) | 164 ⭐ | Docker container for running Claude Code with full permissions and Twilio notifications |
 | [kevinMEH/code-container](https://github.com/kevinMEH/code-container) | 213 ⭐ | Safely run OpenCode, Codex, Claude Code with full permissions |
 | [dwillitzer/claude-settings](https://github.com/dwillitzer/claude-settings) | 76 ⭐ | Claude Code settings and permissions configuration reference |
+| [helpvarsai-alt/vars](https://github.com/helpvarsai-alt/vars) | 1 ⭐ | Local safety guard for AI coding agents: snapshots the working tree, enforces a spend or time cap, restores files with undo, and scrubs secrets from logs |
 
 ---
 
