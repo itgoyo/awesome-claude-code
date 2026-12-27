@@ -102,6 +102,7 @@
 | [MiniCodeMonkey/chief](https://github.com/MiniCodeMonkey/chief) | 444 ⭐ | 用 Claude Code 构建大型项目 —— 将工作拆解为任务并循环执行直到完成 |
 | [bfly123/claude_code_bridge](https://github.com/bfly123/claude_code_bridge) | 2.2k ⭐ | Claude、Codex & Gemini 实时多 AI 协作 —— 持久上下文，最少 Token 开销 |
 | [santifer/career-ops](https://github.com/santifer/career-ops) | 31.8k ⭐ | 基于 Claude Code 的 AI 求职系统 —— 14 种技能模式、Go 看板、PDF 生成 |
+| [pnetcloud/plex-ai](https://github.com/pnetcloud/plex-ai) | 187 ⭐ | 为 Claude Code 专业代理配置模型档位，并用结构化格式交接任务 |
 
 ---
 
