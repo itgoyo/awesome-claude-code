@@ -202,6 +202,7 @@ Large collections of skills, specialized agents, and reusable AI behaviors.
 | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 53.3k ⭐ | Curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows |
 | [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | 15.4k ⭐ | Curated collection of 1000+ agent skills from official dev teams and the community |
 | [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | 11.1k ⭐ | Curated list of Claude Skills, resources, and tools for customizing Claude AI workflows |
+| [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) | 1 ⭐ | B2B prospecting, lead enrichment, email verification, and job-signal skills for Claude Code via Leadsets MCP |
 | [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | 17.4k ⭐ | Single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations |
 | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | 8.1k ⭐ | 66 specialized skills for full-stack developers — transform Claude Code into your expert pair programmer |
 | [slavingia/skills](https://github.com/slavingia/skills) | 7.8k ⭐ | Claude Code skills based on The Minimalist Entrepreneur by Sahil Lavingia |
